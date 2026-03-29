@@ -1,0 +1,16 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "instagram-dm-reader"
+version = "0.1.0"
+description = "Read Instagram direct message exports from the command line"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+instagram-dm-reader = "instagram_dm_reader.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["instagram_dm_reader"]
